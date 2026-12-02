@@ -1,0 +1,276 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.geral {
+    background-color: #F5F2E6;
+    color: #10313f;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.geral.modEscAtivado {
+    background-color: #123237;
+    color: #F5F2E6;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: #5db4d1;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+.titulos {
+    font-family: Impact, sans-serif;
+    text-align: center;
+}
+
+.titulos h1 {
+    font-size: 55px;
+    margin: 0;
+}
+
+.titulos p {
+    font-size: 16px;
+}
+
+/* MENU */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #123237;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #1e558b;
+}
+
+button {
+    background-color: #1e558b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.apresentacao h2 {
+    font-family: Impact, sans-serif;
+    font-size: 35px;
+}
+
+/* PRODUTOS */
+
+.tituloSecao {
+    text-align: center;
+    font-family: Impact, sans-serif;
+    font-size: 32px;
+}
+
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.produto {
+    background-color: #1b323d;
+    color: #F5F2E6;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.produto img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 15px;
+    display: block;
+}
+
+.produto h3 {
+    color: #09bffc;
+}
+
+.produto a {
+    color: #09bffc;
+}
+
+.preco {
+    color: #09bffc;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* SOBRE */
+
+.sobre {
+    text-align: center;
+    padding: 40px;
+}
+
+/* FORMULÁRIOS */
+
+.formulario {
+    background-color: #123237;
+    color: #09bffc;
+    width: 90%;
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.formulario h2 {
+    text-align: center;
+    font-family: Impact, sans-serif;
+    font-size: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+/* LISTA DE USUÁRIOS */
+
+.listaUsuarios {
+    background-color: #123237;
+    color: #09bffc;
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.listaUsuarios h2 {
+    text-align: center;
+}
+
+#lista {
+    padding-left: 25px;
+}
+
+#lista li {
+    background-color: #F5F2E6;
+    color: #123237;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+#lista button {
+    margin-top: 10px;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #123237;
+    color: #F5F2E6;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+.rodape a {
+    color: #09bffc;
+    margin: 10px;
+}
+
+/* MODO ESCURO */
+
+.geral.modEscAtivado .produto {
+    background-color: #191a1a;
+}
+
+.geral.modEscAtivado .listaUsuarios,
+.geral.modEscAtivado .formulario {
+    background-color: #1a1c1c;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .vitrine {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cabecalho {
+        justify-content: center;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .vitrine {
+        grid-template-columns: 1fr;
+    }
+
+    .titulos h1 {
+        font-size: 38px;
+    }
+
+    .cabecalho {
+        flex-direction: column;
+    }
+}
