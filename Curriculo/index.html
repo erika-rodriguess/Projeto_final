@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Érika</title>
+</head>
+
+<body>
+
+    <figure class="header">
+        <img src="./imagens/foto.png" width="200">
+        <figcaption>Imagem semelhante a minha pessoa</figcaption>
+    </figure>
+
+    <h1>Érika Rodrigues Pereira Apparecido</h1>
+
+    <section class="contato">
+        <h2>Contato</h2>
+
+        <!-- Icons -->
+        <ul>
+            <li>
+                <img src="./Icons/call.svg" alt="Telefone">
+                <strong>Telefone:</strong> (43) 99617-2854
+            </li>
+
+            <li>
+                <img src="./Icons/mail.svg" alt="E-mail">
+                <strong>Email:</strong> fransicoerika@gmail.com
+            </li>
+        </ul>
+    </section>
+
+    <!-- Resumo -->
+    <section class="resumo">
+        <h2>Resumo</h2>
+        <p>Sem ideia do que colocar.</p>
+    </section>
+
+    <!-- ODS -->
+    <section class="ods">
+        <h2>ODS que pretendo contribuir</h2>
+
+        <figure>
+            <img src="./imagens/ods1.png" alt="">
+            <figcaption>ODS - Erradicação da pobreza</figcaption>
+        </figure>
+    </section>
+
+    <!-- Experiência -->
+    <section class="experiencia">
+        <h2>Experiência Profissional</h2>
+
+        <div class="item-experiencia">
+            <h3>Auxiliar de escritório | Clube de Campo</h3>
+            <p class="peridodo">Setembro/2025 - Atual</p>
+
+            <ul>
+                <li>Gerenciamento de documentação</li>
+                <li>Atendimento ao público</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="habilidades">
+        <h2>Habilidades</h2>
+
+        <ul>
+            <li>Conhecimento do Pacote Office</li>
+            <li>Inglês intermediário</li>
+        </ul>
+    </section>
+
+    <!-- Educação -->
+    <section class="educacao">
+        <h2>Educação</h2>
+
+        <div class="item-educacao">
+            <h3>Tecnólogo/Graduação em Análise e Desenvolvimento de Sistemas (ADS)</h3>
+            <p>Universidade Tecnológica Federal do Paraná (UTFPR) | 2026 - Em andamento</p>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <div class="contato-formulario">
+
+        <button type="button" onclick="modalContato.showModal()">
+            Enviar Informações de Contato
+        </button>
+
+        <!-- Formulário -->
+        <dialog id="modalContato">
+
+            <form>
+
+                <!-- Nome Completo -->
+                <label for="username">
+                    Nome Completo:
+                    <br>
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Digite seu nome completo"
+                    >
+                </label>
+
+                <br>
+
+                <!-- Link para o Instagram -->
+                <label for="instagram">
+                    Link para o Instagram:
+                    <br>
+                    <input
+                        type="text"
+                        id="instagram"
+                        name="instagram"
+                        placeholder="instagram.com/seu_perfil"
+                    >
+                </label>
+
+                <br>
+
+                <!-- Número do WhatsApp -->
+                <label for="numero">
+                    Número do WhatsApp:
+                    <br>
+                    <input
+                        type="number"
+                        id="numero"
+                        name="numero"
+                        placeholder="(99)9999-9999"
+                    >
+                </label>
+
+                <br>
+                <br>
+
+                <!-- Botão de envio -->
+                <button type="submit">Enviar</button>
+                <button type="button" onclick="modalContato.close()">Fechar</button>
+
+            </form>
+
+        </dialog>
+
+    </div>
+
+</body>
+</html>
