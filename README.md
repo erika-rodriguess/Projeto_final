@@ -82,7 +82,7 @@ Korumi/
 
 ## Acesso ao projeto
 
-- **Repositório:**[Link]([url](https://github.com/erika-rodriguess/Projeto_final.git))
+- **Repositório:**[https://github.com/erika-rodriguess/Projeto_final.git]([url](https://github.com/erika-rodriguess/Projeto_final.git))
 - **Site publicado:** [Link do GitHub Pages]
 
 ---
