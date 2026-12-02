@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - KORUMI</title>
+    <link rel="stylesheet" href="Css/style.css">
+    <script src="Js/script.js" defer></script>
+</head>
+
+<body class="geral">
+
+    <header class="cabecalho">
+
+        <div class="titulos">
+            <h1>KORUMI</h1>
+            <p>Administração de usuários</p>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Início</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="formulario">
+
+            <h2>Cadastrar usuário</h2>
+
+            <form id="formAdmin">
+
+                <label for="nomeAdmin">Nome:</label>
+                <input type="text" id="nomeAdmin"
+                       placeholder="Digite o nome" required>
+
+                <label for="emailAdmin">E-mail:</label>
+                <input type="email" id="emailAdmin"
+                       placeholder="Digite o e-mail" required>
+
+                <button type="submit">Cadastrar</button>
+
+                <button type="button" id="limpar">
+                    Limpar campos
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="listaUsuarios">
+
+            <h2>Usuários cadastrados</h2>
+
+            <label for="pesquisa">Pesquisar usuário:</label>
+
+            <input type="text" id="pesquisa"
+                   placeholder="Digite um nome ou e-mail">
+
+            <ul id="lista">
+            </ul>
+
+            <button type="button" id="excluirTodos">
+                Excluir todos
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>KORUMI - Administração</p>
+        <a href="index.html">Voltar ao início</a>
+    </footer>
+
+</body>
+</html>
